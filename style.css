@@ -1,0 +1,18 @@
+/* Custom minimal styles. Tailwind is loaded via browser build in index.html. */
+:root {
+	--brand: #4f46e5; /* indigo-600 */
+}
+
+/* Make focus outlines more visible for keyboard users */
+*:focus {
+	outline: 2px solid rgba(79,70,229,0.2);
+	outline-offset: 2px;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+	* {
+		transition: none !important;
+		animation: none !important;
+	}
+}

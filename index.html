@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammadali — Portfolio</title>
+    <!-- Tailwind (browser build) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.boxicons.com/fonts/basic/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-50 text-gray-800 antialiased">
+    <!-- Navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-30">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="#" class="font-extrabold text-xl">Muhammadali</a>
+                <nav class="hidden md:flex gap-6 uppercase text-sm font-semibold tracking-wide">
+                    <a href="#home" class="hover:text-indigo-600">Home</a>
+                    <a href="#portfolio" class="hover:text-indigo-600">Portfolio</a>
+                    <a href="#about" class="hover:text-indigo-600">About</a>
+                    <a href="#contact" class="hover:text-indigo-600">Contact</a>
+                </nav>
+                <div class="md:hidden">
+                    <button id="menuBtn" aria-label="Open menu" class="p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500"> 
+                        <i class='bx bx-menu text-2xl'></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobileMenu" class="md:hidden hidden bg-white border-t">
+            <div class="px-4 pt-4 pb-4 space-y-2">
+                <a href="#home" class="block">Home</a>
+                <a href="#portfolio" class="block">Portfolio</a>
+                <a href="#about" class="block">About</a>
+                <a href="#contact" class="block">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <main>
+        <section id="home" class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center max-w-6xl mx-auto px-6 py-12">
+            <div class="space-y-6">
+                <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">Hello, I'm <span class="text-indigo-600">Muhammadali</span></h1>
+                <p class="text-gray-600">Frontend developer and designer focused on creating clean, accessible interfaces. Welcome to my portfolio.</p>
+                <div class="flex gap-4">
+                    <a href="#portfolio" class="inline-flex items-center px-4 py-2 bg-indigo-600 text-white rounded-md shadow hover:bg-indigo-700">View Work</a>
+                    <a href="#contact" class="inline-flex items-center px-4 py-2 border border-indigo-600 text-indigo-600 rounded-md">Contact</a>
+                </div>
+            </div>
+            <div class="flex justify-center">
+                <img src="img/header.webp" alt="Header image" class="w-full max-w-md rounded-lg shadow-lg">
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="bg-white py-12">
+            <div class="max-w-4xl mx-auto px-6">
+                <h2 class="text-2xl font-bold mb-4">About Me</h2>
+                <p class="text-gray-600">I build user-friendly websites using modern HTML, CSS and JavaScript. I enjoy turning ideas into real products, paying special attention to accessibility and performance.</p>
+            </div>
+        </section>
+
+        <!-- Portfolio -->
+        <section id="portfolio" class="py-12">
+            <div class="max-w-6xl mx-auto px-6">
+                <div class="flex items-center justify-between mb-6">
+                    <h2 class="text-2xl font-bold">Selected Projects</h2>
+                    <p class="text-sm text-gray-500">A small selection of my recent work.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Card 1 -->
+                    <article class="bg-white rounded-lg shadow hover:shadow-lg overflow-hidden">
+                        <img src="img/header.webp" alt="Project screenshot" class="w-full h-44 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-semibold">Project One</h3>
+                            <p class="text-sm text-gray-500 mt-2">Brief description of the project and the technologies used.</p>
+                            <div class="mt-3 flex gap-2">
+                                <a class="text-indigo-600 text-sm" href="#">Live</a>
+                                <a class="text-indigo-600 text-sm" href="#">Code</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="bg-white rounded-lg shadow hover:shadow-lg overflow-hidden">
+                        <img src="img/header.webp" alt="Project screenshot" class="w-full h-44 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-semibold">Project Two</h3>
+                            <p class="text-sm text-gray-500 mt-2">Brief description of the project and the technologies used.</p>
+                            <div class="mt-3 flex gap-2">
+                                <a class="text-indigo-600 text-sm" href="#">Live</a>
+                                <a class="text-indigo-600 text-sm" href="#">Code</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="bg-white rounded-lg shadow hover:shadow-lg overflow-hidden">
+                        <img src="img/header.webp" alt="Project screenshot" class="w-full h-44 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-semibold">Project Three</h3>
+                            <p class="text-sm text-gray-500 mt-2">Brief description of the project and the technologies used.</p>
+                            <div class="mt-3 flex gap-2">
+                                <a class="text-indigo-600 text-sm" href="#">Live</a>
+                                <a class="text-indigo-600 text-sm" href="#">Code</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="bg-white py-12">
+            <div class="max-w-3xl mx-auto px-6">
+                <h2 class="text-2xl font-bold mb-4">Contact</h2>
+                <p class="text-gray-600 mb-6">Interested in working together? Send a message and I'll reply as soon as I can.</p>
+                <form action="mailto:your.email@example.com" method="post" encType="text/plain" class="grid grid-cols-1 gap-4">
+                    <label class="sr-only">Name<input name="name" class="border rounded px-3 py-2 w-full" placeholder="Your name"></label>
+                    <label class="sr-only">Email<input name="email" type="email" class="border rounded px-3 py-2 w-full" placeholder="you@example.com"></label>
+                    <label class="sr-only">Message<textarea name="message" rows="5" class="border rounded px-3 py-2 w-full" placeholder="Hi, I'd like to talk about..."></textarea></label>
+                    <div class="flex items-center gap-4">
+                        <button type="submit" class="px-4 py-2 bg-indigo-600 text-white rounded-md">Send</button>
+                        <a href="mailto:your.email@example.com" class="text-sm text-gray-500">Or open in your email client</a>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t py-6">
+        <div class="max-w-6xl mx-auto px-6 text-center text-sm text-gray-500">
+            © <span id="year"></span> Muhammadali. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        menuBtn && menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+        // Year
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
